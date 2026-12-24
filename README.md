@@ -7,15 +7,24 @@
 </p>
 
 <p align="center">
-<b>Backend AI intern at Flyrank</b> &nbsp;·&nbsp; CS at FAST-NUCES, class of 2028<br>
-Open to internships and research in backend, agentic AI and AI security
+CS at FAST-NUCES, class of 2028 &nbsp;·&nbsp; <b>Backend AI Engineer Intern at Flyrank</b>, Jul to Sep 2026<br>
+Open to research internships in agent reliability, retrieval and AI security
 </p>
+
+## Research interests
+
+I'm interested in **agent reliability and retrieval**: I build LLM agents and RAG systems, then test where they fail, through evaluation, debugging and adversarial defense.
+
+- **Attacking RAG chatbots:** [AI Red-Teaming Toolkit](https://github.com/siedaa/AI-red-teaming-toolkit-for-RAG-chatbot-security) runs 35 attacks in 5 categories against a RAG chatbot, scores each answer with an LLM judge, then adds regex and PyTorch guards. Exploited answers fell from 43% to 0% on that prompt set, and a separate 12-attack held-out set was also handled.
+- **Evaluating an agent honestly:** [AI Video Interviewer](https://github.com/siedaa/AI-Video-Interviewer) pairs a LangGraph prep pipeline (SQLite checkpointing, a human approval gate) with a live Gemini voice interviewer. Its 5-persona eval caught the scorer ranking a confident bluffer too high, and the repo reports that instead of tuning it away.
+- **Retrieval across text, tables and figures:** [Multimodal RAG](https://github.com/siedaa/multimodal-rag-attention-paper) puts all three into one ChromaDB store and sends a retrieved figure back to the model at answer time, so it reads the diagram itself.
+- **Comparing retrieval choices:** [RAG Chatbot](https://github.com/siedaa/Rag-chat-bot---aiseason) runs 3 chunking strategies against vector and hybrid (vector + BM25) retrieval, 6 setups side by side on the same question.
 
 ## Selected work
 
 <p align="center">
-<a href="https://github.com/siedaa/AI-Video-Interviewer"><img src="assets/card-interviewer.svg" alt="AI Video Interviewer: a live LiveKit interviewer built with LangGraph, Gemini Live and FastMCP" width="49%"></a>
 <a href="https://github.com/siedaa/AI-red-teaming-toolkit-for-RAG-chatbot-security"><img src="assets/card-redteam.svg" alt="AI Red-Teaming Toolkit for RAG Chatbots: 35 attacks, exploited share cut from 43% to 0%" width="49%"></a>
+<a href="https://github.com/siedaa/AI-Video-Interviewer"><img src="assets/card-interviewer.svg" alt="AI Video Interviewer: a live LiveKit interviewer built with LangGraph, Gemini Live and FastMCP" width="49%"></a>
 </p>
 
 <p align="center">
@@ -25,65 +34,25 @@ Open to internships and research in backend, agentic AI and AI security
 
 ## Stack
 
-#### Languages
-
-<p>
-<img src="assets/stack-languages.svg" alt="Languages: Python, JavaScript, C++, C, C#, Java, SQL" width="100%">
-</p>
-
-#### AI & LLM
-
 <p>
 <img src="assets/stack-ai-llm.svg" alt="AI & LLM: LangGraph, LangChain, MCP, PyTorch, Gemini, Claude API, OpenAI API, Groq, Multimodal RAG" width="100%">
 </p>
-
-#### AI Security
 
 <p>
 <img src="assets/stack-ai-security.svg" alt="AI Security: Prompt-injection testing, Jailbreak testing, LLM-as-judge evals, Regex + ML guardrails, CWE classification, CVSS-style scoring" width="100%">
 </p>
 
-#### Backend & APIs
-
-<p>
-<img src="assets/stack-backend-apis.svg" alt="Backend & APIs: FastAPI, Flask, Django, Node.js, SQLModel, Alembic" width="100%">
-</p>
-
-#### Data & Storage
-
-<p>
-<img src="assets/stack-data-storage.svg" alt="Data & Storage: PostgreSQL, MySQL, SQLite, ChromaDB, pandas, NumPy" width="100%">
-</p>
-
-#### Realtime & Automation
-
-<p>
-<img src="assets/stack-realtime-automation.svg" alt="Realtime & Automation: LiveKit, Playwright, Baileys" width="100%">
-</p>
-
-#### Frontend & UI
-
-<p>
-<img src="assets/stack-frontend-ui.svg" alt="Frontend & UI: React, HTML5, CSS, Streamlit" width="100%">
-</p>
-
-#### Infra & Tooling
-
-<p>
-<img src="assets/stack-infra-tooling.svg" alt="Infra & Tooling: Docker, GitHub Actions, Vercel, DigitalOcean, Linux, Git, GitHub, GitLab, Postman" width="100%">
-</p>
-
-#### AI-assisted dev
-
-<p>
-<img src="assets/stack-ai-assisted-dev.svg" alt="AI-assisted dev: Claude Code, GitHub Copilot, Cursor, Codex" width="100%">
-</p>
+| | |
+|:--|:--|
+| **Languages** | Python · JavaScript · C++ · C · C# · Java · SQL |
+| **Backend & data** | FastAPI · Flask · Django · Node.js · SQLModel · Alembic · PostgreSQL · MySQL · SQLite · ChromaDB · pandas · NumPy |
+| **Realtime & UI** | LiveKit · Playwright · Baileys · React · Streamlit · HTML · CSS |
+| **Infra & tools** | Docker · GitHub Actions · Vercel · DigitalOcean · Linux · Git · Postman · Claude Code · GitHub Copilot · Cursor · Codex |
 
 ## Also shipped
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| [**RAG Chatbot: Chunking & Retrieval**](https://github.com/siedaa/Rag-chat-bot---aiseason) | Benchmarks 3 chunking strategies and 2 retrieval techniques with dedicated A/B scripts | `Python` `RAG` `LLM evaluation` |
 | [**AI Image Relevance Engine**](https://github.com/siedaa/flyrank-capstone-image-relevance) | Flyrank capstone: matches image content to relevance behind a full FastAPI backend | `FastAPI` `Alembic` `Docker` |
 | [**WhatsApp AI Chatbot**](https://github.com/siedaa/WhatsAPP-chat-Bot) | Routes each message to chat, grounded RAG answers, or recall of personal facts, over a plain WhatsApp Web login | `Node.js` `Baileys` `LangChain` `Groq` |
 | [**PDF Report Generator**](https://github.com/siedaa/-PDF-report-generator) | SQL aggregation to HTML to downloadable PDF through headless Chromium, idempotent by design | `FastAPI` `SQLite` `Playwright` |
